@@ -2,6 +2,6 @@
 
 Página de presentación de las aplicaciones de Soluciones Accesibles: https://soluciones-accesibles.github.io
 
-Todo está en `index.html`. Para añadir una aplicación, se copia un bloque `<article class="app">` y se añade su enlace a la lista del comienzo.
+La página está en español (`index.html`), inglés (`en/`) y portugués de Brasil (`pt/`). Al cambiar un texto hay que cambiarlo en los tres. Las capturas de cada idioma están en `imagenes`.
 
 Contacto: solucionesaccesibles@hotmail.com

@@ -2,6 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Soluciones Accesibles</title>
 <meta name="description" content="Aplicaciones accesibles para escribir braille, trabajar con partituras y aprender mecanografía.">
+<link rel="canonical" href="https://soluciones-accesibles.github.io/"><link rel="alternate" hreflang="es" href="https://soluciones-accesibles.github.io/"><link rel="alternate" hreflang="en" href="https://soluciones-accesibles.github.io/en/"><link rel="alternate" hreflang="pt" href="https://soluciones-accesibles.github.io/pt/"><link rel="alternate" hreflang="x-default" href="https://soluciones-accesibles.github.io/">
 <meta property="og:title" content="Soluciones Accesibles"><meta property="og:description" content="Aplicaciones accesibles para escribir braille, trabajar con partituras y aprender mecanografía."><meta property="og:image" content="https://soluciones-accesibles.github.io/imagenes/portada.png"><meta property="og:image:alt" content="Soluciones Accesibles, escrito en letras y en braille."><meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffcf1a'/%3E%3Cg fill='%23131a3d'%3E%3Ccircle cx='21' cy='8' r='3'/%3E%3Ccircle cx='11' cy='16' r='3'/%3E%3Ccircle cx='11' cy='24' r='3'/%3E%3C/g%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -20,6 +21,7 @@ header a{color:inherit}nav a,.idx a{display:inline-block;padding:9px 0;font-weig
 .top{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:center}
 .tools{display:flex;flex-wrap:wrap;gap:8px}button{font:inherit;font-size:.95rem;color:inherit;background:none;border:2px solid;border-radius:8px;padding:8px 13px;min-height:44px;cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lg ul{justify-content:flex-end}.lg [aria-current]{text-decoration-thickness:3px}.lg a:not([aria-current]){font-weight:400}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-top:44px}
 .dots{width:100%;fill:var(--dot)}.dots .v{opacity:.4}
 h1,h2,h3,a{overflow-wrap:anywhere}h1{font-size:min(3.3rem,13vw);line-height:1.05;margin:0 0 .4em}h2{font-size:min(2.2rem,12vw);line-height:1.15;margin:0 0 .4em}h3{font-size:min(1.85rem,11vw);line-height:1.15;margin:0 0 .4em}
@@ -34,6 +36,7 @@ footer{border-top:2px solid;padding-block:22px}
 </style></head><body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header><div class="in">
+<nav class="lg" aria-label="Idioma"><ul><li><a href="./" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="./en/" lang="en" hreflang="en">English</a></li><li><a href="./pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li></ul></nav>
 <div class="top"><nav aria-label="Secciones"><ul><li><a href="#aplicaciones">Aplicaciones</a></li><li><a href="#novedades">Novedades</a></li><li><a href="#contacto">Contacto</a></li></ul></nav>
 <div class="tools" role="group" aria-label="Ajustes de lectura"><button type="button" id="mas">Agrandar letra</button><button type="button" id="menos">Achicar letra</button><button type="button" id="con" aria-pressed="false">Alto contraste</button></div></div>
 <div class="hero"><div><h1>Soluciones Accesibles</h1><p>Aplicaciones accesibles para escribir braille, trabajar con partituras y aprender mecanografía. Hechas para usarse con lector de pantalla, con línea braille o con la vista.</p></div>
@@ -65,7 +68,7 @@ footer{border-top:2px solid;padding-block:22px}
 <p><strong>Para estudiantes de piano con baja visión.</strong></p><ul><li>Abre partituras en MusicXML.</li><li>Ilumina las teclas de cada mano con un color distinto.</li><li>Muestra la partitura y las notas que caen hacia el teclado.</li><li>En español, inglés y portugués de Brasil.</li></ul></div>
 <div class="pic"><img src="imagenes/piano.webp" width="1200" height="938" loading="lazy" alt="Piano Iluminado durante una pieza: arriba la partitura, con la nota que suena resaltada; en el centro, las notas que caen; y abajo el teclado, con las teclas de la mano izquierda en turquesa y las de la derecha en amarillo."></div>
 </div></article>
-<section id="novedades"><div class="in"><h2>Novedades</h2><ul class="txt"><li><strong>Diciembre de 2026.</strong> La Regleta Braille Virtual y el Piano Iluminado ya están también en inglés y portugués de Brasil.</li><li><strong>Diciembre de 2026.</strong> El Transcriptor musical braille ya está en nueve idiomas.</li><li><strong>Diciembre de 2026.</strong> La Máquina Braille Virtual suma catalán, gallego, euskera y alemán.</li></ul></div></section>
+<section id="novedades"><div class="in"><h2>Novedades</h2><ul class="txt"><li><strong>Diciembre de 2026.</strong> Esta página ya está también en inglés y portugués de Brasil.</li><li><strong>Diciembre de 2026.</strong> La Regleta Braille Virtual y el Piano Iluminado ya están también en inglés y portugués de Brasil.</li><li><strong>Diciembre de 2026.</strong> El Transcriptor musical braille ya está en nueve idiomas.</li><li><strong>Diciembre de 2026.</strong> La Máquina Braille Virtual suma catalán, gallego, euskera y alemán.</li></ul></div></section>
 <section id="contacto" class="a0"><div class="in"><h2>Contacto</h2><p class="txt">¿Encontraste un error, tienes una idea o quieres contarnos cómo usas las aplicaciones? Escríbenos a <a href="mailto:solucionesaccesibles@hotmail.com">solucionesaccesibles@hotmail.com</a>.</p></div></section>
 </main>
 <footer><div class="in">Soluciones Accesibles. Lima, Perú.</div></footer>
