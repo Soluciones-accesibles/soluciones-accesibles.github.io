@@ -7,3 +7,5 @@ La página está en nueve idiomas: español (`index.html`) y una carpeta para ca
 Contacto: solucionesaccesibles@hotmail.com
 
 La página se edita directamente en estos archivos: antes de cambiarla, hay que partir de la versión que está en este repositorio.
+
+La portada (`index.html`) abre la versión del idioma del navegador; si no es ninguno de los nueve, abre la inglesa. El menú «Idioma» permite cambiarlo y la elección queda guardada en el navegador (`sa-idioma`). Para enlazar siempre a la versión en español: https://solucionesaccesibles.app/?lang=es

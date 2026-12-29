@@ -1,5 +1,16 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+/* Idioma: solo en la portada. Orden: ?lang= de la dirección, elección guardada, idiomas del navegador, inglés. */
+(function(){var L=['es','en','pt','fr','it','ca','gl','eu','de'],q=/[?&]lang=([a-z]{2})/.exec(location.search),e=null,i,c;
+if(/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|preview/i.test(navigator.userAgent))return;
+if(q&&L.indexOf(q[1])>-1){e=q[1];try{localStorage.setItem('sa-idioma',e)}catch(x){}}
+else{try{e=localStorage.getItem('sa-idioma')}catch(x){}
+if(L.indexOf(e)<0){e=null;var n=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'es'];
+for(i=0;i<n.length&&!e;i++){c=String(n[i]).slice(0,2).toLowerCase();if(L.indexOf(c)>-1)e=c}e=e||'en'}}
+if(e!=='es')location.replace('./'+e+'/'+location.hash);
+else if(q&&history.replaceState)history.replaceState(null,'',location.pathname+location.hash)})();
+</script>
 <title>Soluciones Accesibles</title>
 <meta name="description" content="Aplicaciones accesibles para escribir braille, trabajar con partituras y aprender mecanografía.">
 <link rel="canonical" href="https://solucionesaccesibles.app/"><link rel="alternate" hreflang="es" href="https://solucionesaccesibles.app/"><link rel="alternate" hreflang="en" href="https://solucionesaccesibles.app/en/"><link rel="alternate" hreflang="pt" href="https://solucionesaccesibles.app/pt/"><link rel="alternate" hreflang="fr" href="https://solucionesaccesibles.app/fr/"><link rel="alternate" hreflang="it" href="https://solucionesaccesibles.app/it/"><link rel="alternate" hreflang="ca" href="https://solucionesaccesibles.app/ca/"><link rel="alternate" hreflang="gl" href="https://solucionesaccesibles.app/gl/"><link rel="alternate" hreflang="eu" href="https://solucionesaccesibles.app/eu/"><link rel="alternate" hreflang="de" href="https://solucionesaccesibles.app/de/"><link rel="alternate" hreflang="x-default" href="https://solucionesaccesibles.app/">
@@ -39,10 +50,12 @@ footer{border-top:2px solid;padding-block:22px}
 .why{font-size:1.18rem;line-height:1.5;margin:0 0 .9em}.what{font-size:1.06rem;margin:0 0 1em}
 #quienes .txt,#viene .txt{font-size:1.18rem}
 @media(max-width:760px){.idx{grid-template-columns:minmax(0,1fr)}}
+.lg summary{display:inline-block;list-style:none;cursor:pointer;font-weight:700;font-size:.95rem;border:2px solid;border-radius:8px;padding:8px 13px;min-height:44px;outline-offset:3px}.lg summary::-webkit-details-marker{display:none}.lg summary::after{content:"";display:inline-block;margin-left:.6em;border:.32em solid transparent;border-top-color:currentColor;border-bottom:0;vertical-align:.15em}.lg [open] summary::after{transform:rotate(180deg)}.lg details{text-align:right}.lg [open] ul{padding-top:6px}
+@media(max-width:760px){.lg details{text-align:left}}
 </style></head><body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header><div class="in">
-<nav class="lg" aria-label="Idioma"><ul><li><a href="./" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="./en/" lang="en" hreflang="en">English</a></li><li><a href="./pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="./fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="./it/" lang="it" hreflang="it">Italiano</a></li><li><a href="./ca/" lang="ca" hreflang="ca">Català</a></li><li><a href="./gl/" lang="gl" hreflang="gl">Galego</a></li><li><a href="./eu/" lang="eu" hreflang="eu">Euskara</a></li><li><a href="./de/" lang="de" hreflang="de">Deutsch</a></li></ul></nav>
+<nav class="lg" aria-label="Idioma"><details><summary>Idioma: Español</summary><ul><li><a href="./?lang=es" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="./en/" lang="en" hreflang="en">English</a></li><li><a href="./pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="./fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="./it/" lang="it" hreflang="it">Italiano</a></li><li><a href="./ca/" lang="ca" hreflang="ca">Català</a></li><li><a href="./gl/" lang="gl" hreflang="gl">Galego</a></li><li><a href="./eu/" lang="eu" hreflang="eu">Euskara</a></li><li><a href="./de/" lang="de" hreflang="de">Deutsch</a></li></ul></details></nav>
 <div class="top"><nav aria-label="Secciones"><ul><li><a href="#aplicaciones">Aplicaciones</a></li><li><a href="#quienes">Quiénes somos</a></li><li><a href="#contacto">Contacto</a></li><li><a href="#novedades">Novedades</a></li></ul></nav>
 <div class="tools" role="group" aria-label="Ajustes de lectura"><button type="button" id="mas">Agrandar letra</button><button type="button" id="menos">Achicar letra</button><button type="button" id="con" aria-pressed="false">Alto contraste</button></div></div>
 <div class="hero"><div><h1>Soluciones Accesibles</h1><p class="lema">De una necesidad, una herramienta.</p><p>Así nació cada una de nuestras aplicaciones: de una clase en línea, de una partitura por adaptar, de un programa que ya no se conseguía. Por eso son tan distintas. Las une una misma idea: que nadie deje de aprender, trabajar o crear por no tener la herramienta adecuada.</p><p>Aplicaciones accesibles para escribir braille, trabajar con partituras y aprender mecanografía. Hechas para usarse con lector de pantalla, con línea braille o con la vista.</p></div>
@@ -91,5 +104,7 @@ function pinta(){r.style.setProperty('--z',z);if(c)r.setAttribute('data-c','alto
 function tam(d){z=Math.min(2,Math.max(1,Math.round((z+d)*100)/100));pinta();g('sa-letra',z);$('av').textContent='Letra al '+Math.round(z*100)+' por ciento'}
 z=Math.min(2,Math.max(1,parseFloat(g('sa-letra'))||1));c=g('sa-contraste')==='1';pinta();
 $('mas').onclick=function(){tam(.25)};$('menos').onclick=function(){tam(-.25)};
-$('con').onclick=function(){c=!c;pinta();g('sa-contraste',c?'1':'0')}})();
+$('con').onclick=function(){c=!c;pinta();g('sa-contraste',c?'1':'0')}
+var m=document.querySelector('.lg details');m.onkeydown=function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}};
+[].forEach.call(m.querySelectorAll('a'),function(a){a.addEventListener('click',function(){g('sa-idioma',a.hreflang.slice(0,2))})})})();
 </script></body></html>

@@ -39,10 +39,12 @@ footer{border-top:2px solid;padding-block:22px}
 .why{font-size:1.18rem;line-height:1.5;margin:0 0 .9em}.what{font-size:1.06rem;margin:0 0 1em}
 #quienes .txt,#viene .txt{font-size:1.18rem}
 @media(max-width:760px){.idx{grid-template-columns:minmax(0,1fr)}}
+.lg summary{display:inline-block;list-style:none;cursor:pointer;font-weight:700;font-size:.95rem;border:2px solid;border-radius:8px;padding:8px 13px;min-height:44px;outline-offset:3px}.lg summary::-webkit-details-marker{display:none}.lg summary::after{content:"";display:inline-block;margin-left:.6em;border:.32em solid transparent;border-top-color:currentColor;border-bottom:0;vertical-align:.15em}.lg [open] summary::after{transform:rotate(180deg)}.lg details{text-align:right}.lg [open] ul{padding-top:6px}
+@media(max-width:760px){.lg details{text-align:left}}
 </style></head><body>
 <a class="skip" href="#contenido">Ir para o conteúdo</a>
 <header><div class="in">
-<nav class="lg" aria-label="Idioma"><ul><li><a href="../" lang="es" hreflang="es">Español</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../ca/" lang="ca" hreflang="ca">Català</a></li><li><a href="../gl/" lang="gl" hreflang="gl">Galego</a></li><li><a href="../eu/" lang="eu" hreflang="eu">Euskara</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li></ul></nav>
+<nav class="lg" aria-label="Idioma"><details><summary>Idioma: Português</summary><ul><li><a href="../?lang=es" lang="es" hreflang="es">Español</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li><li><a href="../pt/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../ca/" lang="ca" hreflang="ca">Català</a></li><li><a href="../gl/" lang="gl" hreflang="gl">Galego</a></li><li><a href="../eu/" lang="eu" hreflang="eu">Euskara</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li></ul></details></nav>
 <div class="top"><nav aria-label="Seções"><ul><li><a href="#aplicaciones">Aplicativos</a></li><li><a href="#quienes">Quem somos</a></li><li><a href="#contacto">Contato</a></li><li><a href="#novedades">Novidades</a></li></ul></nav>
 <div class="tools" role="group" aria-label="Ajustes de leitura"><button type="button" id="mas">Aumentar letra</button><button type="button" id="menos">Diminuir letra</button><button type="button" id="con" aria-pressed="false">Alto contraste</button></div></div>
 <div class="hero"><div><h1>Soluciones Accesibles</h1><p class="lema">De uma necessidade, uma ferramenta.</p><p>Assim nasceu cada um dos nossos aplicativos: de uma aula on-line, de uma partitura para adaptar, de um programa que já não se encontrava. Por isso são tão diferentes. Uma mesma ideia os une: que ninguém deixe de aprender, trabalhar ou criar por não ter a ferramenta adequada.</p><p>Aplicativos acessíveis para escrever braille, trabalhar com partituras e aprender digitação. Feitos para serem usados com leitor de tela, com linha braille ou com a visão.</p></div>
@@ -91,5 +93,7 @@ function pinta(){r.style.setProperty('--z',z);if(c)r.setAttribute('data-c','alto
 function tam(d){z=Math.min(2,Math.max(1,Math.round((z+d)*100)/100));pinta();g('sa-letra',z);$('av').textContent='Letra em '+Math.round(z*100)+' por cento'}
 z=Math.min(2,Math.max(1,parseFloat(g('sa-letra'))||1));c=g('sa-contraste')==='1';pinta();
 $('mas').onclick=function(){tam(.25)};$('menos').onclick=function(){tam(-.25)};
-$('con').onclick=function(){c=!c;pinta();g('sa-contraste',c?'1':'0')}})();
+$('con').onclick=function(){c=!c;pinta();g('sa-contraste',c?'1':'0')}
+var m=document.querySelector('.lg details');m.onkeydown=function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}};
+[].forEach.call(m.querySelectorAll('a'),function(a){a.addEventListener('click',function(){g('sa-idioma',a.hreflang.slice(0,2))})})})();
 </script></body></html>
